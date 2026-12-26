@@ -2,7 +2,7 @@
     "version": "0.6.1",
     "description": "Downloads faster than IDM. Free, forever.",
     "homepage": "https://github.com/anefzaoui/misterdownloadmanager",
-    "license": "GPL-3.0-only",
+    "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
             "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.1/MisterDownloadManager-0.6.1-x64.zip",
