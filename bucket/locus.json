@@ -1,0 +1,36 @@
+{
+    "version": "0.7.0",
+    "description": "Locus portable desktop application.",
+    "homepage": "https://github.com/sao-coding/locus",
+    "license": "AGPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/sao-coding/locus/releases/download/v0.7.0/locus-0.7.0-windows-x64-portable.zip",
+            "hash": "7bbd425909f0ee33616d14cf4d539abdaaa6652c598dda35972be887f042e1ad",
+            "extract_dir": "locus-0.7.0-windows-x64-portable"
+        }
+    },
+    "bin": [
+        "locus.exe"
+    ],
+    "shortcuts": [
+        [
+            "locus.exe",
+            "Locus"
+        ]
+    ],
+    "persist": [
+        "data"
+    ],
+    "checkver": {
+        "github": "https://github.com/sao-coding/locus"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/sao-coding/locus/releases/download/v$version/locus-$version-windows-x64-portable.zip",
+                "extract_dir": "locus-$version-windows-x64-portable"
+            }
+        }
+    }
+}
