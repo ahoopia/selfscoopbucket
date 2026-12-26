@@ -1,0 +1,32 @@
+{
+    "version": "0.1.23",
+    "description": "WYSIWYG Markdown editor with wikilinks, backlinks, graph view, and local-first plain-file notes.",
+    "homepage": "https://morz.app/",
+    "license": {
+        "identifier": "Proprietary",
+        "url": "https://github.com/cumany/Morz#license"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/cumany/Morz/releases/download/v0.1.23/Morz_0.1.23_portable.7z",
+            "hash": "10a4d7731bca1df6161d9d3f5d6b3bcaf177475d5aa40c093bd21fbd268b2786"
+        }
+    },
+    "bin": "morz.exe",
+    "shortcuts": [
+        [
+            "morz.exe",
+            "Morz"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/cumany/Morz"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/cumany/Morz/releases/download/v$version/Morz_$version_portable.7z"
+            }
+        }
+    }
+}
