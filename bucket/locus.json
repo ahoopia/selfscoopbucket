@@ -6,8 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/sao-coding/locus/releases/download/v0.7.0/locus-0.7.0-windows-x64-portable.zip",
-            "hash": "7bbd425909f0ee33616d14cf4d539abdaaa6652c598dda35972be887f042e1ad",
-            "extract_dir": "locus-0.7.0-windows-x64-portable"
+            "hash": "7bbd425909f0ee33616d14cf4d539abdaaa6652c598dda35972be887f042e1ad"
         }
     },
     "bin": [
@@ -28,8 +27,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/sao-coding/locus/releases/download/v$version/locus-$version-windows-x64-portable.zip",
-                "extract_dir": "locus-$version-windows-x64-portable"
+                "url": "https://github.com/sao-coding/locus/releases/download/v$version/locus-$version-windows-x64-portable.zip"
             }
         }
     }
