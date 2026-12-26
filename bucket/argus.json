@@ -11,13 +11,13 @@
     },
     "bin": [
         [
-            "Argus_0.9.2_.exe",
+            "Argus_0.9.2_x64.exe",
             "argus"
         ]
     ],
     "shortcuts": [
         [
-            "Argus_0.9.2_.exe",
+            "Argus_0.9.2_x64.exe",
             "Argus"
         ]
     ],
