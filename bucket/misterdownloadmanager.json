@@ -30,10 +30,6 @@
                 "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v$version/MisterDownloadManager-$version-x64.zip",
                 "extract_dir":"MisterDownloadManager-$version-x64"
             }
-        },
-        "hash": {
-            "url": "$url.sha256",
-            "find": "([a-fA-F0-9]{64})"
         }
     }
 }
