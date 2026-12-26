@@ -11,13 +11,13 @@
     },
     "bin": [
         [
-            "Argus_$version_x64.exe",
+            "Argus_0.9.2.exe",
             "argus"
         ]
     ],
     "shortcuts": [
         [
-            "Argus_$version_x64.exe",
+            "Argus_0.9.2.exe",
             "Argus"
         ]
     ],
@@ -29,6 +29,18 @@
             "64bit": {
                 "url": "https://github.com/Ray-lea/Argus/releases/download/v$version/Argus_$version_x64.exe"
             }
-        }
+        },
+        "bin": [
+            [
+                "Argus_$version_x64.exe",
+                "argus"
+            ]
+        ],
+        "shortcuts": [
+            [
+                "Argus_$version_x64.exe",
+                "Argus"
+            ]
+        ]
     }
 }
