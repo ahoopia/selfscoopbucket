@@ -18,7 +18,9 @@
     ],
     "persist": "data",
     "checkver": {
-        "github": "https://github.com/sao-coding/locus"
+        "url": "https://api.github.com/repos/sao-coding/locus/releases",
+        "jsonpath": "$[0].tag_name",
+        "regex": "(?i)v?(.+)"
     },
     "autoupdate": {
         "architecture": {
