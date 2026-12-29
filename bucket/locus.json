@@ -1,12 +1,12 @@
 {
-    "version": "0.9.0-rc.1",
+    "version": "0.9.0-rc.3",
     "description": "Locus portable desktop application.",
     "homepage": "https://github.com/sao-coding/locus",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sao-coding/locus/releases/download/v0.9.0-rc.1/locus-0.9.0-rc.1-windows-x64-portable.zip",
-            "hash": "41a1ba82f0910d847037f50d61bdd9d753c39ca1daaf8b52b016f268e3d22a3f"
+            "url": "https://github.com/sao-coding/locus/releases/download/v0.9.0-rc.3/locus-0.9.0-rc.3-windows-x64-portable.zip",
+            "hash": "fecca99f1080a06a3365f96aecf4af24fa5443886799a189d42a5ee372ba83fb"
         }
     },
     "bin": "locus.exe",
