@@ -1,12 +1,12 @@
 {
-    "version": "20270101",
+    "version": "20270102",
     "description": "Very experimental Nintendo Switch 2 emulator written in C++.",
     "homepage": "https://github.com/Eglantine-Community/Eglantine",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Eglantine-Community/Eglantine/releases/download/daily-20270101/eglantine_daily-20270101_windows-x86_64.zip",
-            "hash": "4ac8a31a267707b2b042ccdc857971782b15c3ed6a03660f0477575f00800203"
+            "url": "https://github.com/Eglantine-Community/Eglantine/releases/download/daily-20270102/eglantine_daily-20270102_windows-x86_64.zip",
+            "hash": "53a621128456c18d6ea58210f726db5e839efe0ff4157749d26c29c6d7219069"
         }
     },
     "bin": "eglantine.exe",
